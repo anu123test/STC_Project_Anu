@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="4" total="6" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-10T21:08:59 IST" name="Default suite" finished-at="2025-11-10T21:09:25 IST" duration-ms="25321">
+    <groups>
+    </groups>
+    <test started-at="2025-11-10T21:08:59 IST" name="Default test" finished-at="2025-11-10T21:09:25 IST" duration-ms="25321">
+      <class name="stc_anu_orangehrm_pack.STC_OrangeHRM_Class_LoginTest">
+        <test-method is-config="true" signature="setupBrowser()[pri:0, instance:stc_anu_orangehrm_pack.STC_OrangeHRM_Class_LoginTest@3c407114]" started-at="2025-11-10T21:08:59 IST" name="setupBrowser" finished-at="2025-11-10T21:09:02 IST" duration-ms="2581" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupBrowser -->
+        <test-method signature="login()[pri:0, instance:stc_anu_orangehrm_pack.STC_OrangeHRM_Class_LoginTest@3c407114]" started-at="2025-11-10T21:09:02 IST" name="login" finished-at="2025-11-10T21:09:05 IST" duration-ms="2700" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:stc_anu_orangehrm_pack.STC_OrangeHRM_Class_LoginTest@3c407114]" started-at="2025-11-10T21:09:24 IST" name="closeBrowser" finished-at="2025-11-10T21:09:25 IST" duration-ms="232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- stc_anu_orangehrm_pack.STC_OrangeHRM_Class_LoginTest -->
+      <class name="stc_anu_orangehrm_pack.STC_OrangeHRM_Class_PIM_AddEmpTest">
+        <test-method signature="AddEmployeeDetail()[pri:0, instance:stc_anu_orangehrm_pack.STC_OrangeHRM_Class_PIM_AddEmpTest@2ef3eef9]" started-at="2025-11-10T21:09:05 IST" name="AddEmployeeDetail" finished-at="2025-11-10T21:09:24 IST" duration-ms="19678" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddEmployeeDetail -->
+      </class> <!-- stc_anu_orangehrm_pack.STC_OrangeHRM_Class_PIM_AddEmpTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
